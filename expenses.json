@@ -1,0 +1,16 @@
+[
+    {
+        "amount": 35.0,
+        "description": "lanche",
+        "category": "Alimentacao",
+        "date": "2026-03-05",
+        "timestamp": 1772679848.706367
+    },
+    {
+        "amount": 350.0,
+        "description": "jogo",
+        "category": "Lazer",
+        "date": "2026-03-05",
+        "timestamp": 1772679883.174604
+    }
+]
